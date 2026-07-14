@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Code Quality
+
+-   Update `colorjs.io` dependency to remove need for colorspace registration workaround ([#80272](https://github.com/WordPress/gutenberg/pull/80272)).
+
 ## 1.0.0 (2026-07-14)
 
 ### Stable Release
