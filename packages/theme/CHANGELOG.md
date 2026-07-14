@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Enhancements
+
+-   Widen the optional `vite` peer dependency range to accept Vite 8, so projects on Vite 8 can install the package without peer resolution conflicts.
+
 ## 1.0.0 (2026-07-14)
 
 ### Stable Release
