@@ -1,0 +1,1 @@
+import"./index-f4jNoyUy.js";import{u as s}from"./index-Crn_6UjL.js";import{s as t}from"./index-BdyiFTwq.js";import{u as o}from"./lock-unlock-Ceuf8AiZ.js";import{a as e}from"./remove-CkNztXW1.js";function useSettings(...i){const{clientId:n=null}=s();return e(s=>o(s(t)).getBlockSettings(n,...i),[n,...i])}export{useSettings as u};

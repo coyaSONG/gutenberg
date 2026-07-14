@@ -1,0 +1,1 @@
+import{f as e}from"./useRenderElement-B52rX0Kq.js";import{r as o}from"./iframe-C0ayjMpS.js";const t=o.createContext(void 0);function useCheckboxGroupContext(r=!0){const n=o.useContext(t);if(void 0===n&&!r)throw new Error(e(3));return n}export{useCheckboxGroupContext as u};
