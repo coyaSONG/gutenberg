@@ -59,10 +59,11 @@ const PlaylistTrackEdit = ( {
 		useContext( PlaylistContext );
 	const { createErrorNotice } = useDispatch( noticesStore );
 	const { replaceBlocks } = useDispatch( blockEditorStore );
+	const hasTrackSource = !! src || !! temporaryURL;
+
 	function onUploadError( message ) {
 		createErrorNotice( message, { type: 'snackbar' } );
 	}
-	const hasTrackSource = !! src || !! temporaryURL;
 
 	useEffect( () => {
 		if (
@@ -81,7 +82,7 @@ const PlaylistTrackEdit = ( {
 	] );
 
 	useUploadMediaFromBlobURL( {
-		src: temporaryURL,
+		url: temporaryURL,
 		allowedTypes: ALLOWED_MEDIA_TYPES,
 		onChange: onSelectTrack,
 		onError: onUploadError,
