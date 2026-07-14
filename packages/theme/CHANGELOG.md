@@ -4,7 +4,7 @@
 
 ### Enhancements
 
--   Widen the optional `vite` peer dependency range to accept Vite 8, so projects on Vite 8 can install the package without peer resolution conflicts.
+-   Widen the optional `vite` peer dependency range to accept Vite 8, so projects on Vite 8 can install the package without peer resolution conflicts ([#80267](https://github.com/WordPress/gutenberg/pull/80267)).
 
 ## 1.0.0 (2026-07-14)
 
